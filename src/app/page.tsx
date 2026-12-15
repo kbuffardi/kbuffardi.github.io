@@ -37,10 +37,10 @@ export default function Home() {
               </div>
             </div>
             <div className="p-6 m-0.5 bg-neutral-800 border border-neutral-700 rounded-lg shadow w-full">
-              <h5 className="mb-2 text-2xl font-bold tracking-tight text-gray-900 text-white">Office Hours (OCNL 220)</h5>
+              <h5 className="mb-2 text-2xl font-bold tracking-tight text-gray-900 text-white">Student Office Hours (OCNL 220)</h5>
               <div className="flex-wrap text-neutral-300">
-                <p><span className="font-bold">Fall 2026</span></p>
-                <p><b>Tuesdays/Thursday</b>: 11am - 1pm</p>
+                <p><span className="font-bold">Fall 2026 - FINALS WEEK!</span></p>
+                <p><b>Tuesday/Thursday</b>: 12am - 2pm</p>
                 <p><u><a href="https://wiki.charon.click/#faculty-office-hours">Live Updates</a></u></p>
               </div>
             </div>
